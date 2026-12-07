@@ -19,6 +19,8 @@ Agent outputs are drafts and recommendations for a human to review. Publishing i
 
 The repository includes **108 reusable playbooks** under [marketing-agents/skills](marketing-agents/skills/). They cover practical work across marketing strategy, content, SEO, social media, campaigns, analytics, and growth. Each playbook gives an agent a focused role, clear inputs, and a repeatable workflow.
 
+To try the search experience optimization playbook, use the [companion worksheet on Free AI Skills](https://downloadfreeaiskills.com/listing/search-experience-optimization/) to compare a search query with its landing page and choose one change to test.
+
 The self-hosted marketing desk runs a four-step workflow:
 
 1. **CMO** assesses the brief and identifies strategic direction and gaps.
