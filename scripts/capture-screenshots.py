@@ -10,6 +10,7 @@ import argparse
 import os
 from pathlib import Path
 import subprocess
+import shutil
 import sys
 import tempfile
 import time
@@ -89,7 +90,7 @@ def main():
     args = parser.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as p:
-        browser = p.chromium.launch()
+        browser = p.chromium.launch(channel="chrome") if shutil.which("google-chrome") else p.chromium.launch()
         capture_desk(browser)
         if args.full:
             capture_full(browser)
