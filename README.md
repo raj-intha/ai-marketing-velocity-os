@@ -39,6 +39,12 @@ Actual product screenshots are captured by [the verification workflow](https://g
 
 ![Actual agent campaign review](docs/screenshots/campaign-review.png)
 
+### Full dashboard
+
+![Actual Velocity OS dashboard](docs/screenshots/dashboard.png)
+
+![Actual agent skills library](docs/screenshots/skills-library.png)
+
 <!-- screenshots:end -->
 
 ## Choose your edition
