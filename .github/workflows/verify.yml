@@ -77,3 +77,32 @@ jobs:
           git diff --cached --quiet && exit 0
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "docs: capture working Velocity OS screenshots"
           git push
+  publish-full-screenshots:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: [full-dashboard, publish-screenshots]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: full-product-screenshots
+          path: docs/screenshots
+      - name: Publish full dashboard captures
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p = Path("README.md")
+          s = p.read_text()
+          marker = "<!-- screenshots:end -->"
+          if "docs/screenshots/dashboard.png" not in s:
+              s = s.replace(marker, "### Full dashboard\n\n![Actual Velocity OS dashboard](docs/screenshots/dashboard.png)\n\n![Actual agent skills library](docs/screenshots/skills-library.png)\n\n" + marker, 1)
+              p.write_text(s)
+          PY
+          git add docs/screenshots/*.png README.md
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "docs: capture full Velocity OS dashboard"
+          git push
