@@ -4,7 +4,11 @@
 
 Plan campaigns, coordinate specialist agents, review their work, and turn proven marketing practices into repeatable workflows. Fork it, clone it, or download the ZIP — the launcher is at the root.
 
-[Quick start](#quick-start) · [Screenshots](#product-screenshots) · [Full dashboard](#full-dashboard) · [108 skills](marketing-agents/skills/) · [License](#license)
+[Download ZIP](https://github.com/raj-intha/ai-marketing-velocity-os/archive/refs/heads/main.zip) · [Fork on GitHub](https://github.com/raj-intha/ai-marketing-velocity-os/fork) · [Quick start](#quick-start) · [Full dashboard](#full-dashboard) · [108 skills](marketing-agents/skills/)
+
+![Velocity OS — full marketing dashboard from a verified clean installation](docs/screenshots/dashboard.png)
+
+*Actual full dashboard, captured from the running application in a clean installation.*
 
 ## Quick start
 
@@ -29,7 +33,7 @@ The default local mode uses clearly identified templates, not live language-mode
 
 ## Product screenshots
 
-Actual product screenshots are captured by [the verification workflow](https://github.com/raj-intha/ai-marketing-velocity-os/actions/workflows/verify.yml), using a fictional company and a real local campaign run. The gallery is populated after the first successful screenshot job.
+Actual product screenshots are captured by [the verification workflow](https://github.com/raj-intha/ai-marketing-velocity-os/actions/workflows/verify.yml), using a fictional company and a real local campaign run. The screenshots below show the setup and campaign workflow; the full dashboard is shown above.
 
 <!-- screenshots:start -->
 
@@ -40,8 +44,6 @@ Actual product screenshots are captured by [the verification workflow](https://g
 ![Actual agent campaign review](docs/screenshots/campaign-review.png)
 
 ### Full dashboard
-
-![Actual Velocity OS dashboard](docs/screenshots/dashboard.png)
 
 ![Actual agent skills library](docs/screenshots/skills-library.png)
 
