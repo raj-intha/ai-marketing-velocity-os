@@ -3,7 +3,7 @@ import { Link, Navigate, useNavigate } from 'react-router-dom';
 import CampaignDesk from './CampaignDesk';
 import './experience.css';
 
-const repository = 'https://github.com/velocityos-blip/vos';
+const repository = 'https://github.com/raj-intha/ai-marketing-velocity-os';
 export const roles = [
   ['CMO','Strategy','Sets the direction and delegates the brief.'],
   ['Digital Marketing','Channels','Designs the channel experiment and success metric.'],

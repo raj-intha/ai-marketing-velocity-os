@@ -1,4 +1,16 @@
--e 
-# Environment files
+# Local secrets, application data, generated artifacts
+.env
+.env.*
+!.env.example
 *.env
 *.env.*
+!*.env.example
+.velocity.env
+**/private/
+*.sqlite*
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+build/
+.DS_Store

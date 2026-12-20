@@ -19,7 +19,7 @@ export default function WorkspaceShell({user,logout,children}){
  <Link to="/dashboard" className="workspaceLogo" onClick={()=>setOpen(false)}><span>V</span><div>Velocity OS<small>MARKETING WORKSPACE</small></div></Link>
  <nav aria-label="Workspace navigation"><p>WORKSPACE</p>{workspaceSections.map(([key,label,icon])=><Link key={key} to={'/dashboard?view='+key} aria-current={location.pathname==='/dashboard'&&section===key?'page':undefined} onClick={()=>setOpen(false)}><span aria-hidden="true">{icon}</span>{label}</Link>)}
  <p>ORGANIZATION</p>{secondary.map(([url,label,icon])=><Link key={url} to={url} aria-current={location.pathname===url?'page':undefined} onClick={()=>setOpen(false)}><span aria-hidden="true">{icon}</span>{label}</Link>)}</nav>
- <div className="workspaceIdentity"><strong>{user?.full_name||user?.name||'Your account'}</strong><small>{user?.email}</small><div><a href="https://github.com/velocityos-blip/vos" target="_blank" rel="noreferrer">GitHub ↗</a><button onClick={logout}>Sign out</button></div></div>
+ <div className="workspaceIdentity"><strong>{user?.full_name||user?.name||'Your account'}</strong><small>{user?.email}</small><div><a href="https://github.com/raj-intha/ai-marketing-velocity-os" target="_blank" rel="noreferrer">GitHub ↗</a><button onClick={logout}>Sign out</button></div></div>
  </aside>
  <div className="workspaceBody"><header className="workspaceTopbar"><button className="workspaceMenu" aria-label="Open navigation" aria-expanded={open} onClick={()=>setOpen(!open)}>☰</button><span>Workspace <b>/</b> <strong>{title}</strong></span><Link to="/dashboard?view=settings">Manage automation →</Link></header>
  <main id="workspace-content" className="workspaceContent" tabIndex={-1}>{children}</main></div>
