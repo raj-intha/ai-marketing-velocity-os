@@ -32,7 +32,13 @@ The default local mode uses clearly identified templates, not live language-mode
 Actual product screenshots are captured by [the verification workflow](https://github.com/raj-intha/ai-marketing-velocity-os/actions/workflows/verify.yml), using a fictional company and a real local campaign run. The gallery is populated after the first successful screenshot job.
 
 <!-- screenshots:start -->
-The screenshot gallery is awaiting its first automated capture. You can generate it from a fresh checkout with [the screenshot script](scripts/capture-screenshots.py).
+
+![Actual Velocity OS setup screen](docs/screenshots/workspace-setup.png)
+
+![Actual campaign brief workspace](docs/screenshots/campaign-brief.png)
+
+![Actual agent campaign review](docs/screenshots/campaign-review.png)
+
 <!-- screenshots:end -->
 
 ## Choose your edition
